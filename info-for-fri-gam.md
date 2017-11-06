@@ -21,3 +21,6 @@ run .nds file!11
 it work!1
 
 tested on acekard2i
+
+
+[chekc out 3ds version too!! ](https://github.com/kekmaster97/fefosheep-3ds)
